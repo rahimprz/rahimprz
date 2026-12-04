@@ -117,13 +117,7 @@ Admin panels, reporting and live metrics that give owners a clear view of the bu
 <a href="https://www.linkedin.com/in/mhmdrahim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://contra.com/muhammad_raahim_svu3rbml"><img src="https://img.shields.io/badge/Contra-181717?style=for-the-badge&logo=handshake&logoColor=white"/></a>
 
-<br/><br/>
 
-<a href="https://contra.com/muhammad_raahim_svu3rbml">
-  <img src="https://github.com/rahimprz/rahimprz/blob/main/hiremeoncontra-light.png?raw=true" alt="Hire me on Contra" width="230"/>
-</a>
-
-<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1500&color=8B949E&center=true&vCenter=true&width=520&lines=Thanks+for+stopping+by+%E2%80%94+let%27s+build+something+that+lasts." alt="Thanks for stopping by"/>
 
